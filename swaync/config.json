@@ -1,0 +1,126 @@
+{
+  "$schema": "/etc/xdg/swaync/configSchema.json",
+
+  "positionX": "right",
+  "positionY": "top",
+
+  "control-center-positionX": "right",
+  "control-center-positionY": "top",
+
+  "control-center-margin-top": 10,
+  "control-center-margin-bottom": 10,
+  "control-center-margin-right": 10,
+  "control-center-margin-left": 0,
+
+  "control-center-width": 380,
+  "control-center-height": 720,
+
+  "notification-window-width": 340,
+
+  "layer": "overlay",
+
+  "notification-visibility": {
+    "default": "visible",
+    "critical": "visible"
+  },
+
+  "timeout": 5,
+  "timeout-low": 3,
+  "timeout-critical": 0,
+
+  "fit-to-screen": false,
+
+  "cssPriority": "user",
+
+  "keyboard-shortcuts": true,
+
+  "image-visibility": "when-available",
+
+  "transition-time": 200,
+
+  "hide-on-clear": false,
+  "hide-on-action": true,
+
+  "script-fail-notify": true,
+
+  "widgets": [
+    "dnd",
+    "buttons-grid",
+    "backlight",
+    "volume",
+    "mpris",
+    "notifications"
+  ],
+
+  "widget-config": {
+    "dnd": {
+      "text": "Do Not Disturb",
+      "show-icon": true
+    },
+
+  "buttons-grid": {
+    "buttons-per-row": 2,
+    "actions": [
+        {
+          "label": "󰖩  Wi-Fi",
+          "type": "toggle",
+          "active": false,
+          "command": "/home/diego/.config/swaync/scripts/quick-settings.sh wifi-toggle",
+          "update-command": "/home/diego/.config/swaync/scripts/quick-settings.sh wifi-state"
+        },
+        {
+          "label": "󰂯  Bluetooth",
+          "type": "toggle",
+          "active": false,
+          "command": "/home/diego/.config/swaync/scripts/quick-settings.sh bluetooth-toggle",
+          "update-command": "/home/diego/.config/swaync/scripts/quick-settings.sh bluetooth-state"
+        },
+        {
+          "label": "󰤨  Networks",
+          "command": "/home/diego/.config/waybar/scripts/network.sh --picker"
+        },
+        {
+          "label": "󰕾  Sound",
+          "command": "pavucontrol"
+        }
+      ]
+    },
+
+    "backlight": {
+      "label": "Brightness",
+      "device": "panel",
+      "subsystem": "backlight",
+      "show-percentage": true,
+      "show-slider": true,
+      "show-icon": true,
+      "icon-size": 16
+    },
+
+    "volume": {
+      "label": "Volume",
+      "show-percentage": true,
+      "show-slider": true,
+      "show-icon": true,
+      "icon-size": 16
+    },
+
+    "mpris": {
+      "label": "Media",
+      "show-icon": true,
+      "show-label": true,
+      "show-controls": true,
+      "show-seek-buttons": false,
+      "show-track": true,
+      "show-album-art": false,
+      "max-title-length": 28,
+      "max-artist-length": 24
+    },
+
+    "notifications": {
+      "group": true,
+      "show-notification-count": true,
+      "clear-all-button": true,
+      "text": "Clear all"
+    }
+  }
+}

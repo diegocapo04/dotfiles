@@ -1,0 +1,267 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 13px;
+}
+
+/* Finestra principale del pannello */
+window {
+    background: rgba(28, 28, 30, 0.80);
+    color: #f5f5f7;
+
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 12px;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
+}
+
+/* Notifica singola */
+.notification {
+    background: rgba(40, 40, 42, 0.84);
+    color: #f5f5f7;
+
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 12px;
+
+    margin: 6px;
+    padding: 8px;
+}
+
+.notification-content {
+    padding: 6px;
+}
+
+.notification-default .notification-content {
+    color: #f5f5f7;
+}
+
+.notification-critical .notification-content {
+    color: #ff453a;
+}
+
+.notification-default {
+    border-left: 3px solid rgba(255, 255, 255, 0.18);
+}
+
+.notification-critical {
+    border-left: 3px solid #ff453a;
+}
+
+/* Titoli e testi */
+.notification .title {
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.notification .time {
+    color: #aeaeb2;
+    font-size: 12px;
+}
+
+.notification .description {
+    color: #e4e4e7;
+}
+
+/* Pulsanti di azione nelle notifiche */
+.notification .notification-action {
+    background: rgba(255, 255, 255, 0.08);
+    color: #f5f5f7;
+
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 8px;
+
+    padding: 4px 8px;
+}
+
+.notification .notification-action:hover {
+    background: rgba(255, 255, 255, 0.14);
+}
+
+/* Pulsante chiudi notifica */
+.close-button {
+    background: rgba(255, 69, 58, 0.18);
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 69, 58, 0.35);
+    border-radius: 8px;
+
+    padding: 4px 8px;
+}
+
+.close-button:hover {
+    background: rgba(255, 69, 58, 0.28);
+}
+
+/* Widget Do Not Disturb */
+.widget-dnd {
+    margin: 8px;
+    padding: 6px;
+    border-radius: 10px;
+}
+
+.widget-dnd > switch {
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 10px;
+}
+
+.widget-dnd > switch:checked {
+    background: rgba(10, 132, 255, 0.28);
+    border-color: rgba(10, 132, 255, 0.45);
+}
+
+/* Lista notifiche */
+.widget-notifications {
+    margin: 6px;
+}
+
+.widget-notifications .notification-row {
+    margin: 4px 6px;
+}
+
+/* Pulsante “Pulisci tutto” */
+.widget-notifications .clear-button {
+    background: rgba(255, 255, 255, 0.08);
+    color: #f5f5f7;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+
+    margin: 6px 8px 8px;
+    padding: 6px 10px;
+}
+
+.widget-notifications .clear-button:hover {
+    background: rgba(255, 255, 255, 0.14);
+}
+
+/* Contatore notifiche */
+.notification-group .notification-group-count {
+    background: rgba(10, 132, 255, 0.26);
+    color: #ffffff;
+
+    border-radius: 10px;
+    padding: 2px 7px;
+    font-weight: 700;
+}
+
+/* Scrollbar minimale */
+scrolledwindow .notification-row {
+    margin: 2px 4px;
+}
+
+scrolledwindow scrollbar {
+    border-radius: 8px;
+    min-width: 8px;
+}
+
+scrolledwindow scrollbar slider {
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 8px;
+    min-width: 8px;
+}
+
+scrolledwindow scrollbar slider:hover {
+    background: rgba(255, 255, 255, 0.26);
+}
+
+
+/* ===== Quick settings sliders ===== */
+
+.widget-backlight,
+.widget-volume,
+.widget-mpris {
+    margin: 6px 8px;
+    padding: 8px;
+    border-radius: 10px;
+    background: rgba(40, 40, 42, 0.70);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.widget-backlight label,
+.widget-volume label,
+.widget-mpris label {
+    color: #f5f5f7;
+    font-weight: 700;
+}
+
+/* Sliders */
+scale trough {
+    min-height: 6px;
+    min-width: 6px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 6px;
+}
+
+scale highlight {
+    background: rgba(10, 132, 255, 0.65);
+    border-radius: 6px;
+}
+
+scale slider {
+    min-width: 16px;
+    min-height: 16px;
+    background: #f5f5f7;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+scale slider:hover {
+    background: #ffffff;
+}
+
+/* Media controls */
+.widget-mpris .player-title {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.widget-mpris .player-artist {
+    color: #aeaeb2;
+}
+
+.widget-mpris button {
+    background: rgba(255, 255, 255, 0.08);
+    color: #f5f5f7;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 8px;
+    padding: 4px 8px;
+}
+
+.widget-mpris button:hover {
+    background: rgba(255, 255, 255, 0.14);
+}
+
+.widget-mpris button:disabled {
+    opacity: 0.35;
+}
+
+/* Quick settings */
+.widget-buttons-grid {
+    margin: 6px 8px;
+    padding: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 12px;
+    background-color: rgba(40, 40, 42, 0.70);
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button {
+    min-height: 34px;
+    margin: 2px;
+    padding: 4px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 9px;
+    background-color: rgba(255, 255, 255, 0.07);
+    color: #f5f5f7;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button.active,
+.widget-buttons-grid > flowbox > flowboxchild > button.toggle:checked {
+    border-color: rgba(10, 132, 255, 0.48);
+    background-color: rgba(10, 132, 255, 0.26);
+    color: #ffffff;
+}

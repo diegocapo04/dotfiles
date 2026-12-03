@@ -1,0 +1,166 @@
+configuration {
+    modi: "drun";
+    show-icons: true;
+    drun-display-format: "{name}";
+    display-drun: "";
+    hover-select: true;
+    me-select-entry: "";
+    me-accept-entry: "MousePrimary";
+}
+
+* {
+    bg:              rgba(30, 30, 32, 0.84);
+    bg-search:       rgba(255, 255, 255, 0.09);
+    bg-selected:     rgba(10, 132, 255, 0.28);
+
+    fg:              #f5f5f7;
+    fg-muted:        #aeaeb2;
+    blue:            #0a84ff;
+
+    border-color:    rgba(255, 255, 255, 0.14);
+
+    font: "JetBrainsMono Nerd Font 12";
+
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    transparency: "real";
+
+    location: center;
+    anchor: center;
+
+    width: 560px;
+    height: 440px;
+
+    x-offset: 0px;
+    y-offset: -90px;
+
+    background-color: @bg;
+
+    border: 1px;
+    border-color: @border-color;
+    border-radius: 16px;
+
+    padding: 10px;
+
+    children: [ mainbox ];
+}
+
+mainbox {
+    background-color: transparent;
+    spacing: 9px;
+
+    children: [
+        inputbar,
+        listview
+    ];
+}
+
+inputbar {
+    background-color: @bg-search;
+
+    border: 0px;
+    border-radius: 10px;
+
+    padding: 11px 13px;
+    spacing: 10px;
+
+    children: [
+        prompt,
+        entry
+    ];
+}
+
+prompt {
+    background-color: transparent;
+    text-color: @fg-muted;
+
+    padding: 0px;
+    margin: 0px;
+
+    str: "";
+}
+
+entry {
+    background-color: transparent;
+    text-color: @fg;
+
+    placeholder: "Cerca applicazioni…";
+    placeholder-color: @fg-muted;
+
+    cursor: text;
+    vertical-align: 0.5;
+
+    padding: 0px;
+}
+
+listview {
+    background-color: transparent;
+
+    columns: 1;
+    lines: 6;
+
+    cycle: true;
+    dynamic: true;
+    fixed-height: false;
+
+    scrollbar: false;
+    layout: vertical;
+
+    spacing: 3px;
+    padding: 0px;
+}
+
+element {
+    background-color: transparent;
+    text-color: @fg;
+
+    orientation: horizontal;
+
+    border-radius: 9px;
+    padding: 8px 10px;
+    spacing: 11px;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element alternate.normal {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element selected.normal {
+    background-color: @bg-selected;
+    text-color: #ffffff;
+}
+
+element-icon {
+    background-color: transparent;
+    size: 28px;
+    vertical-align: 0.5;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+
+    vertical-align: 0.5;
+    expand: true;
+}
+
+message {
+    background-color: transparent;
+    text-color: @fg-muted;
+    padding: 8px;
+}
+
+textbox {
+    background-color: transparent;
+    text-color: @fg-muted;
+    vertical-align: 0.5;
+}

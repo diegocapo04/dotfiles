@@ -1,0 +1,11 @@
+show=dmenu
+insensitive=true
+allow_images=false
+hide_scroll=true
+prompt=
+location=top_right
+width=360
+height=440
+x_offset=-10
+y_offset=10
+normal_window=true

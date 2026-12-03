@@ -1,0 +1,14 @@
+[[mgr.prepend_keymap]]
+on = "T"
+run = "shell --orphan -- alacritty"
+desc = "Open terminal at current dir"
+
+[[mgr.prepend_keymap]]
+on = "C"
+run = "shell --orphan -- code %s"
+desc = "Open in VS Code"
+
+[[mgr.prepend_keymap]]
+on = "E"
+run = "shell --block -- nvim %s"
+desc = "Open in Neovim"

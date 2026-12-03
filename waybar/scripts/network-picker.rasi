@@ -1,0 +1,80 @@
+configuration {
+    show-icons: false;
+    disable-history: true;
+    hide-scrollbar: true;
+}
+
+* {
+    bg-glass:   rgba(30, 26, 46, 0.55);
+    bg-card:    rgba(40, 32, 58, 0.55);
+    bg-hover:   rgba(180, 140, 200, 0.35);
+    fg0:        #f5eef8;
+    accent:     #c9a0dc;
+
+    background-color: transparent;
+    text-color: @fg0;
+    font: "JetBrainsMono Nerd Font 12";
+}
+
+window {
+    background-color: @bg-glass;
+    border-radius: 28px;
+    border: 1px;
+    border-color: rgba(255, 255, 255, 0.15);
+    width: 900px;
+    padding: 0px;
+    location: center;
+    anchor: center;
+}
+
+mainbox {
+    background-color: transparent;
+    children: [ "listview" ];
+    padding: 0px;
+}
+
+listview {
+    columns: 6;
+    lines: 1;
+    spacing: 0px;
+    fixed-height: true;
+    fixed-columns: true;
+    cycle: true;
+    padding: 0px;
+}
+
+element {
+    orientation: vertical;
+    padding: 40px 8px;
+    border-radius: 0px;
+    background-color: @bg-card;
+    text-color: @fg0;
+    cursor: pointer;
+    border: 0px 1px 0px 0px;
+    border-color: rgba(255, 255, 255, 0.06);
+}
+
+element-icon {
+    size: 42px;
+    horizontal-align: 0.5;
+    margin: 0px 0px 22px 0px;
+}
+
+element-text {
+    font: "JetBrainsMono Nerd Font 11";
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+}
+
+/* La card selezionata si "solleva": angoli arrotondati pronunciati,
+   sfondo più chiaro/glass e leggero glow, come nel riferimento visivo */
+element selected {
+    background-color: @bg-hover;
+    text-color: #ffffff;
+    border-radius: 26px;
+    border: 0px;
+}
+
+element selected element-text {
+    text-color: #ffffff;
+}

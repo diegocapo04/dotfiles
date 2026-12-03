@@ -1,0 +1,60 @@
+* {
+    font: "JetBrainsMono Nerd Font 12";
+    background: rgba(30, 30, 46, 0.92);
+    border: 1px solid rgba(137, 180, 250, 0.18);
+    border-radius: 12px;
+    padding: 10px;
+    margin: 0px;
+}
+
+window {
+    min-width: 340px;
+    min-height: 220px;
+    background: rgba(30, 30, 46, 0.92);
+    border: 1px solid rgba(137, 180, 250, 0.18);
+    border-radius: 12px;
+    padding: 10px;
+}
+
+entry {
+    background: rgba(49, 50, 68, 0.7);
+    border: 1px solid rgba(137, 180, 250, 0.18);
+    border-radius: 8px;
+    padding: 6px 10px;
+    margin: 0px 0px 8px 0px;
+    color: #cdd6f4;
+}
+
+entry:focus {
+    border-color: rgba(137, 180, 250, 0.45);
+    background: rgba(49, 50, 68, 0.85);
+}
+
+listview {
+    background: transparent;
+    border: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+element {
+    background: transparent;
+    color: #cdd6f4;
+    padding: 6px 8px;
+    margin: 2px 0px;
+    border-radius: 8px;
+}
+
+element:selected {
+    background: rgba(137, 180, 250, 0.25);
+    color: #ffffff;
+}
+
+element-text {
+    color: inherit;
+}
+
+element-icon {
+    size: 18px;
+    margin: 0px 8px 0px 0px;
+}

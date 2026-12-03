@@ -1,0 +1,172 @@
+{
+    "layer": "top",
+    "position": "top",
+
+    "height": 28,
+    "margin-top": 0,
+    "margin-left": 0,
+    "margin-right": 0,
+    "margin-bottom": 2,
+
+    "spacing": 2,
+    "fixed-center": true,
+
+    "modules-left": [
+        "custom/launcher",
+        "hyprland/workspaces"
+    ],
+
+    "modules-center": [
+        "clock"
+    ],
+
+    "modules-right": [
+        "network",
+        "bluetooth",
+        "pulseaudio",
+        "battery",
+        "tray",
+        "custom/notifications",
+        "custom/power"
+    ],
+
+    "custom/launcher": {
+        "format": "󰣇",
+        "on-click": "rofi -show drun -theme ~/.config/rofi/spotlight.rasi",
+        "tooltip": true,
+        "tooltip-format": "Application"
+    },
+
+    "hyprland/workspaces": {
+        "disable-scroll": false,
+        "all-outputs": true,
+        "on-click": "activate",
+        "format": "{id}",
+        "persistent-workspaces": {
+            "*": 5
+        },
+        "tooltip": false
+    },
+
+    "clock": {
+        "interval": 1,
+        "format": "{:%a %d %b  %H:%M}",
+        "format-alt": "{:%A, %d %B %Y  ·  %H:%M:%S}",
+        "tooltip-format": "<big>{:%A, %d %B %Y}</big>\n<tt><small>{calendar}</small></tt>",
+        "on-click-right": "mode",
+
+        "calendar": {
+            "mode": "month",
+            "weeks-pos": "left",
+            "on-scroll": 1,
+            "format": {
+                "months": "<span color='#0a84ff'><b>{}</b></span>",
+                "days": "<span color='#f5f5f7'>{}</span>",
+                "weeks": "<span color='#8e8e93'><b>W{}</b></span>",
+                "weekdays": "<span color='#0a84ff'><b>{}</b></span>",
+                "today": "<span color='#0a84ff'><b><u>{}</u></b></span>"
+            }
+        }
+    },
+
+    "network": {
+        "interval": 5,
+        "format-wifi": "{icon}",
+        "format-ethernet": "󰈀",
+        "format-disconnected": "󰤭",
+        "format-icons": [
+            "󰤟",
+            "󰤢",
+            "󰤥",
+            "󰤨"
+        ],
+        "tooltip-format-wifi": "{essid}\nSegnale: {signalStrength}%\nIP: {ipaddr}/{cidr}",
+        "tooltip-format-ethernet": "Ethernet: {ifname}\nIP: {ipaddr}/{cidr}",
+        "tooltip-format-disconnected": "Nessuna connessione attiva",
+        "on-click": "~/.config/waybar/scripts/wofi-wifi.sh"
+    },
+
+    "bluetooth": {
+        "format": "󰂯",
+        "format-disabled": "󰂲",
+        "format-connected": "󰂱",
+        "format-connected-battery": "󰂱",
+        "tooltip-format": "{controller_alias}\t{controller_address}\n\nNessun dispositivo connesso",
+        "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{num_connections} connessi\n\n{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+        "tooltip-format-enumerate-connected-battery": "{device_alias}\t{device_address}\t{device_battery_percentage}%",
+        "on-click": "~/.config/waybar/scripts/wofi-bluetooth.sh"
+    },
+
+    "pulseaudio": {
+        "format": "{icon}",
+        "format-muted": "󰝟",
+        "format-icons": {
+            "default": [
+                "󰕿",
+                "󰖀",
+                "󰕾"
+            ],
+            "headphone": "󰋋",
+            "hands-free": "󰋎",
+            "headset": "󰋎",
+            "phone": "󰏲",
+            "portable": "󰏲",
+            "car": "󰄋"
+        },
+        "scroll-step": 5,
+        "on-click": "pamixer -t",
+        "on-click-right": "pavucontrol",
+        "tooltip": true,
+        "tooltip-format": "Volume: {volume}%"
+    },
+
+    "battery": {
+        "states": {
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon} {capacity}%",
+        "format-charging": "󰂄 {capacity}%",
+        "format-plugged": "󰚥 {capacity}%",
+        "format-icons": [
+            "󰁺",
+            "󰁼",
+            "󰁾",
+            "󰂀",
+            "󰁹"
+        ],
+        "tooltip-format": "{timeTo}, {power:.1f} W"
+    },
+
+    "tray": {
+        "icon-size": 15,
+        "spacing": 7
+    },
+
+    "custom/notifications": {
+        "format": "{icon}",
+        "format-icons": {
+            "none": "",
+            "notification": "",
+            "dnd-none": "",
+            "dnd-notification": "",
+            "inhibited-none": "",
+            "inhibited-notification": "",
+            "dnd-inhibited-none": "",
+            "dnd-inhibited-notification": ""
+        },
+        "return-type": "json",
+        "exec": "swaync-client -swb",
+        "on-click": "swaync-client -t -sw",
+        "on-click-right": "swaync-client -d -sw",
+        "tooltip": false
+    },
+
+    "custom/power": {
+        "format": "󰐥",
+        "tooltip": true,
+        "tooltip-format": "Sessione e spegnimento",
+        "on-click": "~/.config/waybar/scripts/powermenu.sh"
+    }
+}

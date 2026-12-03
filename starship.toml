@@ -1,0 +1,59 @@
+add_newline = true
+
+format = """
+$directory\
+$git_branch\
+$git_status\
+$python\
+$nodejs\
+$cmd_duration\
+$line_break\
+$character"""
+
+[directory]
+style = "bold #89b4fa"
+format = "[$path]($style)[$read_only]($read_only_style) "
+truncation_length = 4
+truncate_to_repo = false
+truncation_symbol = "…/"
+read_only = " "
+read_only_style = "#f38ba8"
+home_symbol = "~"
+
+[git_branch]
+symbol = " "
+style = "#cba6f7"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+style = "#f9e2af"
+format = '([$all_status$ahead_behind]($style) )'
+conflicted = "=${count} "
+ahead = "↑${count} "
+behind = "↓${count} "
+diverged = "↕↑${ahead_count}↓${behind_count} "
+untracked = "?${count} "
+stashed = "*${count} "
+modified = "!${count} "
+staged = "+${count} "
+renamed = "»${count} "
+deleted = "×${count} "
+
+[python]
+symbol = " "
+style = "#a6e3a1"
+format = '[${symbol}${version}( \($virtualenv\))]($style) '
+
+[nodejs]
+symbol = " "
+style = "#a6e3a1"
+format = "[$symbol$version]($style) "
+
+[cmd_duration]
+min_time = 2000
+style = "#a6adc8"
+format = "[took $duration]($style) "
+
+[character]
+success_symbol = "[❯](bold #a6e3a1)"
+error_symbol = "[❯](bold #f38ba8)"
